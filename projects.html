@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selected Works | My Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+
+    <nav class="project-nav">
+        <a href="index.html" class="project-logo">L. ✳</a>
+
+        <div class="project-nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="https://github.com/laman-09"
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+    </nav>
+
+    <main class="projects-page">
+
+        <!-- INTRODUCTION -->
+        <header class="projects-hero">
+            <div class="edition">
+                <span>PERSONAL PORTFOLIO</span>
+                <span>2026 — VOL. 01</span>
+            </div>
+
+            <p class="project-eyebrow">✳ THE ART OF LEARNING BY DOING</p>
+
+            <h1>Ideas into<br><em>reality.</em></h1>
+
+            <p class="projects-intro">
+                Three projects. Three different challenges.
+                One journey through the world of technology.
+            </p>
+
+            <div class="project-index">
+                <a href="#project-one">01 — Electronics ↘</a>
+                <a href="#project-two">02 — Programming ↘</a>
+                <a href="#project-three">03 — Robotics ↘</a>
+            </div>
+
+            <div class="hero-star" aria-hidden="true">✳</div>
+        </header>
+
+        <!-- PROJECT ONE -->
+        <section class="project-case" id="project-one">
+
+            <div class="case-image">
+                <img src="images/logic-gates.jpg"
+                     alt="Logic gates constructed on a breadboard"
+                     loading="lazy">
+
+                <span class="image-number">01.</span>
+                <span class="image-label">THE ELECTRONICS LAB</span>
+            </div>
+
+            <div class="case-content">
+                <p class="project-eyebrow">01 / DIGITAL ELECTRONICS</p>
+
+                <h2>Beyond<br><em>Binary.</em></h2>
+
+                <h3>Construction of Logic Gates</h3>
+
+                <p>
+                    This project explored the physical foundations
+                    of digital computing through the construction
+                    of AND, OR and NOT logic gates on a breadboard.
+                    It connected theoretical Boolean logic with
+                    practical electronic circuits.
+                </p>
+
+                <div class="project-tags">
+                    <span>Breadboard</span>
+                    <span>Boolean Logic</span>
+                    <span>Electronics</span>
+                </div>
+
+                <details class="project-details">
+                    <summary>Explore the project</summary>
+
+                    <p>
+                        The AND gate produces a HIGH output only
+                        when both inputs are HIGH. The OR gate
+                        produces a HIGH output when at least one
+                        input is HIGH. The NOT gate reverses
+                        its input.
+                    </p>
+
+                    <p>
+                        Through this project, I explored how
+                        fundamental logical operations can be
+                        represented using physical circuits.
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE LOGIC SIMULATOR -->
+        <section class="logic-lab">
+
+            <p class="project-eyebrow">INTERACTIVE EXPERIENCE / 01</p>
+
+            <h2>The Logic <em>Lab.</em></h2>
+
+            <p>
+                Experiment with digital logic.
+                Select a gate and toggle the inputs
+                to discover how the output changes.
+            </p>
+
+            <div class="simulator">
+
+                <div class="gate-selector">
+                    <button class="gate-button selected"
+                            data-gate="AND">AND</button>
+
+                    <button class="gate-button"
+                            data-gate="OR">OR</button>
+
+                    <button class="gate-button"
+                            data-gate="NOT">NOT</button>
+                </div>
+
+                <div class="circuit-display">
+
+                    <div class="circuit-inputs">
+                        <button class="logic-input"
+                                id="input-a"
+                                aria-pressed="false">
+                            A: 0
+                        </button>
+
+                        <button class="logic-input"
+                                id="input-b"
+                                aria-pressed="false">
+                            B: 0
+                        </button>
+                    </div>
+
+                    <div class="circuit-wire"></div>
+
+                    <div class="gate-symbol" id="gate-symbol">
+                        AND
+                    </div>
+
+                    <div class="circuit-wire"></div>
+
+                    <div class="circuit-output">
+                        <div class="output-light" id="output-light"></div>
+                        <span id="output-value" aria-live="polite">
+                            OUTPUT: 0
+                        </span>
+                    </div>
+
+                </div>
+
+                <p id="gate-explanation">
+                    AND outputs 1 only when both inputs are 1.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- PROJECT TWO -->
+        <section class="project-case reverse" id="project-two">
+
+            <div class="case-image">
+                <img src="images/hour-of-code.jpg"
+                     alt="Hour of Code project photograph"
+                     loading="lazy">
+
+                <span class="image-number">02.</span>
+                <span class="image-label">THE CODING EXPERIENCE</span>
+            </div>
+
+            <div class="case-content">
+
+                <p class="project-eyebrow">02 / PROGRAMMING</p>
+
+                <h2>Code to<br><em>Create.</em></h2>
+
+                <h3>Hour of Code</h3>
+
+                <p>
+                    An exploration of programming and computational
+                    thinking through the Hour of Code initiative.
+                    This project focused on making coding concepts
+                    accessible and engaging.
+                </p>
+
+                <div class="project-tags">
+                    <span>Programming</span>
+                    <span>Education</span>
+                    <span>Teamwork</span>
+                </div>
+
+                <details class="project-details">
+                    <summary>Explore the project</summary>
+
+                    <p>
+                        Add the details of your Hour of Code
+                        activity, your responsibilities, the
+                        participants and what you learned.
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- PROJECT THREE -->
+        <section class="project-case" id="project-three">
+
+            <div class="case-image">
+                <img src="images/robotics.jpg"
+                     alt="LEGO Mindstorms EV3 robotics project"
+                     loading="lazy">
+
+                <span class="image-number">03.</span>
+                <span class="image-label">THE ROBOTICS LAB</span>
+            </div>
+
+            <div class="case-content">
+
+                <p class="project-eyebrow">03 / ROBOTICS</p>
+
+                <h2>Intelligence<br><em>in Motion.</em></h2>
+
+                <h3>LEGO Mindstorms EV3</h3>
+
+                <p>
+                    A robotics project exploring the connection
+                    between software and the physical world.
+                    Using LEGO Mindstorms EV3, our team worked
+                    on robot construction and programming.
+                </p>
+
+                <div class="project-tags">
+                    <span>LEGO EV3</span>
+                    <span>Robotics</span>
+                    <span>Programming</span>
+                </div>
+
+                <details class="project-details">
+                    <summary>Explore the project</summary>
+
+                    <p>
+                        Add your robot's final objective,
+                        the sensors and motors you used,
+                        your contribution and the results
+                        of your team's testing.
+                    </p>
+                </details>
+            </div>
+        </section>
+
+        <!-- CLOSING -->
+        <section class="projects-ending">
+
+            <p>THE END OF THIS CHAPTER — NOT THE JOURNEY</p>
+
+            <h2>Always a work<br><em>in progress.</em></h2>
+
+            <a href="about.html">Discover more about me ↗</a>
+
+        </section>
+
+    </main>
+
+    <footer class="project-footer">
+        <span>© 2026 — Personal Portfolio</span>
+        <a href="https://github.com/laman-09"
+           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="#">Back to top ↑</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/projects.js"></script>
+
+</body>
+</html>
