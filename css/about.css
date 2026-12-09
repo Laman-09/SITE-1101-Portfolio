@@ -1,0 +1,425 @@
+
+/* ABOUT PAGE — THE PERSONAL EDITION */
+
+.about-page {
+    background: #F7F0E6;
+    color: #33252A;
+    overflow: hidden;
+}
+
+.about-page .eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: #70283D;
+    margin-bottom: 25px;
+}
+
+/* HERO SECTION */
+
+.about-hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 70px;
+    min-height: 85vh;
+    padding: 90px 9%;
+}
+
+.about-hero-text {
+    position: relative;
+    z-index: 2;
+    animation: aboutEntrance 1s ease both;
+}
+
+.about-hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(55px, 8vw, 115px);
+    font-weight: normal;
+    line-height: .95;
+    letter-spacing: -.06em;
+    color: #70283D;
+    margin: 25px 0 35px;
+}
+
+.about-hero h1 em {
+    color: #A36C7C;
+    font-weight: normal;
+}
+
+.about-hero-text > p:not(.eyebrow) {
+    font-size: 17px;
+    line-height: 1.9;
+    max-width: 480px;
+    margin-bottom: 35px;
+}
+
+.about-hero .btn {
+    display: inline-block;
+    padding: 16px 28px;
+    background: #70283D;
+    color: #F7F0E6;
+    text-decoration: none;
+    border: 1px solid #70283D;
+    transition: .35s ease;
+}
+
+.about-hero .btn:hover {
+    background: transparent;
+    color: #70283D;
+    transform: translateY(-5px);
+}
+
+/* EDITORIAL PORTRAIT */
+
+.about-portrait {
+    position: relative;
+    min-height: 420px;
+    padding: 15px;
+    background: #E5D0CB;
+    border: 1px solid #70283D40;
+    transform: rotate(3deg);
+    box-shadow: 20px 25px 0 #70283D15;
+    transition: transform .6s ease;
+    animation: aboutEntrance 1.3s ease both;
+}
+
+.about-portrait:hover {
+    transform: rotate(0deg) scale(1.02);
+}
+
+.about-portrait img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    background: #D9B9B8;
+}
+
+.about-portrait::before {
+    content: "THE PERSONAL EDITION";
+    position: absolute;
+    top: -18px;
+    left: 20px;
+    background: #70283D;
+    color: #F7F0E6;
+    padding: 12px 20px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    z-index: 3;
+}
+
+.about-portrait::after {
+    content: "L.";
+    position: absolute;
+    right: -25px;
+    bottom: -25px;
+    width: 90px;
+    height: 90px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #70283D;
+    color: #F7F0E6;
+    font-family: Georgia, serif;
+    font-size: 50px;
+    font-style: italic;
+}
+
+/* PERSONAL STORY */
+
+.story-section {
+    position: relative;
+    padding: 100px 12%;
+    background: #70283D;
+    color: #F7F0E6;
+}
+
+.story-section .eyebrow {
+    color: #D9B9B8;
+}
+
+.story-section h2,
+.timeline-section h2,
+.skills-section h2,
+.interests-section h2 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: clamp(42px, 6vw, 85px);
+    line-height: 1.05;
+    letter-spacing: -.045em;
+    margin: 20px 0 35px;
+}
+
+.story-section > p:not(.eyebrow) {
+    max-width: 750px;
+    font-size: 18px;
+    line-height: 2;
+    margin-bottom: 20px;
+    color: #F7F0E6;
+}
+
+.story-section::after {
+    content: "✳";
+    position: absolute;
+    right: 8%;
+    top: 45px;
+    font-size: 100px;
+    opacity: .15;
+    animation: aboutRotate 25s linear infinite;
+}
+
+/* ACADEMIC TIMELINE */
+
+.timeline-section {
+    padding: 100px 10%;
+}
+
+.timeline-section h2 {
+    color: #70283D;
+}
+
+.timeline {
+    position: relative;
+    max-width: 850px;
+    margin: 60px auto 0;
+    padding-left: 40px;
+    border-left: 1px solid #70283D60;
+    counter-reset: timeline;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+    counter-increment: timeline;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #70283D;
+    left: -47px;
+    top: 35px;
+    box-shadow: 0 0 0 6px #F7F0E6;
+}
+
+.timeline-card {
+    position: relative;
+    background: #FFFAF3;
+    border: 1px solid #70283D20;
+    padding: 35px;
+    transition: .4s ease;
+}
+
+.timeline-card::after {
+    content: "0" counter(timeline);
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-family: Georgia, serif;
+    font-size: 45px;
+    color: #70283D20;
+}
+
+.timeline-card:hover {
+    transform: translateX(10px);
+    box-shadow: 0 15px 35px #70283D12;
+    border-color: #70283D;
+}
+
+.timeline-card h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    color: #70283D;
+    margin: 0 45px 15px 0;
+}
+
+.timeline-card p {
+    line-height: 1.8;
+    max-width: 90%;
+}
+
+/* INTERACTIVE SKILL COLLECTION */
+
+.skills-section {
+    padding: 100px 10%;
+    background: #E5D0CB;
+}
+
+.skills-section h2 {
+    color: #70283D;
+}
+
+.skills-section .project-tags {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.skills-section .project-tags span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 115px;
+    padding: 20px;
+    border: 1px solid #70283D40;
+    border-radius: 0;
+    background: #F7F0E6;
+    color: #70283D;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    transition: .35s ease;
+}
+
+.skills-section .project-tags span:hover {
+    background: #70283D;
+    color: #F7F0E6;
+    transform: translateY(-8px) rotate(-2deg);
+    box-shadow: 0 12px 20px #70283D20;
+}
+
+/* PERSONAL INTERESTS */
+
+.interests-section {
+    position: relative;
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.interests-section h2 {
+    color: #70283D;
+}
+
+.interests-section > p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 30px auto;
+    font-size: 18px;
+    line-height: 1.9;
+}
+
+.interests-section::after {
+    content: "✦";
+    display: block;
+    color: #70283D;
+    font-size: 45px;
+    margin-top: 35px;
+    animation: aboutRotate 15s linear infinite;
+}
+
+/* SCROLL ANIMATIONS */
+
+.about-animate {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease,
+                transform .8s ease;
+}
+
+.about-animate.about-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@keyframes aboutEntrance {
+    from {
+        opacity: 0;
+        translate: 0 30px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+
+@keyframes aboutRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 850px) {
+    .about-hero {
+        grid-template-columns: 1fr;
+        gap: 45px;
+        padding: 70px 8%;
+    }
+
+    .about-portrait {
+        max-width: 450px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .skills-section .project-tags {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .story-section,
+    .timeline-section,
+    .skills-section,
+    .interests-section {
+        padding: 65px 8%;
+    }
+
+    .story-section::after {
+        font-size: 55px;
+    }
+}
+
+@media (max-width: 450px) {
+    .about-portrait {
+        min-height: 300px;
+    }
+
+    .about-portrait img {
+        height: 300px;
+    }
+
+    .about-portrait::after {
+        width: 60px;
+        height: 60px;
+        right: -10px;
+        font-size: 32px;
+    }
+
+    .timeline {
+        padding-left: 25px;
+    }
+
+    .timeline-item::before {
+        left: -32px;
+    }
+
+    .timeline-card {
+        padding: 22px;
+    }
+
+    .skills-section .project-tags span {
+        font-size: 17px;
+        min-height: 90px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .about-page *,
+    .about-page *::before,
+    .about-page *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .about-animate {
+        opacity: 1;
+        transform: none;
+    }
+}
