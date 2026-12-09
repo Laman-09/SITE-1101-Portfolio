@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Me | Laman Abdullayeva</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/projects.css">
+    <link rel="stylesheet" href="css/game.css">
+</head>
+
+<body>
+
+    <nav class="project-nav">
+        <a href="index.html" class="project-logo">L. ✳</a>
+
+        <div class="project-nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="https://github.com/laman-09"
+               target="_blank"
+               rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+    </nav>
+
+    <main class="about-page">
+
+        <!-- ABOUT HERO -->
+
+        <section class="about-hero">
+
+            <div class="about-hero-text">
+
+                <p class="eyebrow">✳ THE PERSON BEHIND THE PROJECTS</p>
+
+                <h1>More than<br><em>a student.</em></h1>
+
+                <p>
+                    I'm Laman Abdullayeva. This portfolio brings
+                    together my academic experiences, technology
+                    projects and personal interests.
+                </p>
+
+                <a href="#my-story" class="btn">
+                    Discover my story ↓
+                </a>
+
+            </div>
+
+            <div class="about-portrait">
+
+                <img src="images/profile.jpg"
+                     alt="Portrait of Laman Abdullayeva">
+
+            </div>
+
+        </section>
+
+        <!-- MY STORY -->
+
+        <section class="story-section" id="my-story">
+
+            <p class="eyebrow">01 / THE INTRODUCTION</p>
+
+            <h2>Behind the name.</h2>
+
+            <p>
+                My SITE 1101 experience has introduced me to
+                different areas of technology, from constructing
+                electronic circuits to programming and robotics.
+            </p>
+
+            <p>
+                Through this portfolio, I want to document my
+                development and reflect on the practical
+                experiences behind each project.
+            </p>
+
+        </section>
+
+        <!-- EDUCATION -->
+
+        <section class="timeline-section">
+
+            <p class="eyebrow">02 / MY ACADEMIC JOURNEY</p>
+
+            <h2>Learning by doing.</h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <h3>University Education</h3>
+                        <p>[Add your university and major]</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <h3>Digital Electronics</h3>
+                        <p>
+                            Construction of AND, OR and NOT
+                            logic gates on a breadboard.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <h3>Hour of Code</h3>
+                        <p>
+                            Exploring programming and
+                            computational thinking.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-card">
+                        <h3>Robotics</h3>
+                        <p>
+                            Exploring robot construction and
+                            programming with LEGO EV3.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS -->
+
+        <section class="skills-section">
+
+            <p class="eyebrow">03 / MY TOOLKIT</p>
+
+            <h2>Skills in development.</h2>
+
+            <div class="project-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Git & GitHub</span>
+                <span>Digital Electronics</span>
+                <span>Robotics</span>
+                <span>Problem Solving</span>
+                <span>Teamwork</span>
+            </div>
+
+        </section>
+
+        <!-- PERSONAL INTERESTS -->
+
+        <section class="interests-section">
+
+            <p class="eyebrow">04 / BEYOND THE CLASSROOM</p>
+
+            <h2>The other side of me.</h2>
+
+            <p>
+                [Add your actual hobbies, interests,
+                extracurricular activities and ambitions here.]
+            </p>
+
+        </section>
+
+        
+<section class="discovery-game" id="discovery-game">
+
+    <div class="game-edition">
+        <span>✳ THE PERSONAL ARCHIVE</span>
+        <span>EXPERIENCE NO. 01</span>
+    </div>
+
+    <p class="game-eyebrow">AN INTERACTIVE RESUME</p>
+
+    <h2>Unlock<br><em>my world.</em></h2>
+
+    <p class="game-intro">
+        Every person has a story.
+        Discover mine, one chapter at a time.
+        Unlock all six chapters to complete the experience.
+    </p>
+
+    <div class="game-dashboard">
+
+        <div class="game-stat">
+            <span>DISCOVERY PROGRESS</span>
+            <strong id="game-percent">0%</strong>
+        </div>
+
+        <div class="game-stat">
+            <span>EXPERIENCE POINTS</span>
+            <strong id="game-xp">0 XP</strong>
+        </div>
+
+        <div class="game-stat">
+            <span>CHAPTERS UNLOCKED</span>
+            <strong id="game-count">0 / 6</strong>
+        </div>
+
+    </div>
+
+    <div class="game-progress"
+         role="progressbar"
+         aria-label="Discovery progress"
+         aria-valuemin="0"
+         aria-valuemax="100"
+         aria-valuenow="0">
+
+        <div id="game-progress-fill"></div>
+
+    </div>
+
+    <div class="game-grid" id="game-grid"></div>
+
+    <div class="game-story" id="game-story"
+         aria-live="polite" hidden>
+
+        <p class="game-eyebrow" id="chapter-number"></p>
+
+        <h3 id="chapter-title"></h3>
+
+        <p id="chapter-description"></p>
+
+    </div>
+
+    <div class="game-achievement" id="game-achievement">
+
+        <div class="achievement-icon">🏆</div>
+
+        <div>
+            <h3>The Curious Explorer</h3>
+            <p id="achievement-message">
+                Unlock all six chapters to earn this achievement.
+            </p>
+        </div>
+
+    </div>
+
+    <button class="game-reset" id="game-reset">
+        ↻ Restart the experience
+    </button>
+
+    <div id="game-confetti" aria-hidden="true"></div>
+
+</section>
+
+
+
+    </main>
+
+    <footer class="project-footer">
+
+        <span>© 2026 — Laman Abdullayeva</span>
+
+        <a href="https://github.com/laman-09"
+           target="_blank"
+           rel="noopener noreferrer">GitHub ↗</a>
+
+        <a href="#">Back to top ↑</a>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/game.js"></script>
+
+</body>
+</html>
