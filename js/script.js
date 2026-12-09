@@ -76,3 +76,21 @@ const yearElement = document.querySelector(".footer-year");
 if (yearElement) {
     yearElement.textContent = new Date().getFullYear();
 }
+
+// Custom cursor glow
+const cursorGlow = document.createElement("div");
+cursorGlow.className = "cursor-glow";
+document.body.appendChild(cursorGlow);
+
+document.addEventListener("mousemove", (event) => {
+    cursorGlow.style.left = `${event.clientX}px`;
+    cursorGlow.style.top = `${event.clientY}px`;
+});
+
+document.addEventListener("mousedown", () => {
+    cursorGlow.classList.add("cursor-click");
+});
+
+document.addEventListener("mouseup", () => {
+    cursorGlow.classList.remove("cursor-click");
+});
