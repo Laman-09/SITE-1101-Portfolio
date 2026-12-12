@@ -2,52 +2,60 @@
 // Interactive resume: chapter discovery game
 
 (() => {
-    const chapters = [
-        {
-            title: "My Story",
-            icon: "✦",
-            description:
-                "My name is Laman Abdullayeva. " +
-                "This chapter introduces my personal background, " +
-                "experiences and the journey that brought me here."
-        },
-        {
-            title: "Education",
-            icon: "🎓",
-            description:
-                "I am developing my academic knowledge through " +
-                "university courses and practical technology projects."
-        },
-        {
-            title: "My Skills",
-            icon: "⌘",
-            description:
-                "My current learning journey includes HTML, CSS, " +
-                "JavaScript, digital electronics and robotics."
-        },
-        {
-            title: "Beyond Academics",
-            icon: "♡",
-            description:
-                "This chapter is dedicated to my personal interests, " +
-                "hobbies and activities outside the classroom."
-        },
-        {
-            title: "My Ambitions",
-            icon: "✳",
-            description:
-                "This chapter explores my future goals and " +
-                "the skills I hope to develop."
-        },
-        {
-            title: "Project Journey",
-            icon: "⚡",
-            description:
-                "My SITE 1101 projects include constructing AND, " +
-                "OR and NOT logic gates on a breadboard, " +
-                "Hour of Code and LEGO EV3 robotics."
-        }
-    ];
+    
+const chapters = [
+    {
+        title: "My Story",
+        icon: "✦",
+        description:
+            "I'm Laman Abdullayeva, a graduate of ADA School. " +
+            "My academic performance and GPA earned me admission " +
+            "to ADA University in 2026."
+    },
+    {
+        title: "Education",
+        icon: "🎓",
+        description:
+            "I study Computer Engineering at ADA University. " +
+            "My academic journey brings together programming, " +
+            "digital electronics and engineering concepts."
+    },
+    {
+        title: "My Skills",
+        icon: "⌘",
+        description:
+            "My skills include Python, programming and critical " +
+            "thinking. Through practical university projects, " +
+            "I am also developing my knowledge of web development, " +
+            "digital systems and robotics."
+    },
+    {
+        title: "Beyond Academics",
+        icon: "♡",
+        description:
+            "Outside university, I enjoy sports, fitness, " +
+            "photography and cinematography. I have been a Fiesta " +
+            "volunteer since January 2025 and volunteered at " +
+            "the 2026 Baku Grand Prix."
+    },
+    {
+        title: "Beyond Borders",
+        icon: "✳",
+        description:
+            "Russian is my native language. I have advanced " +
+            "English skills, intermediate Azerbaijani and " +
+            "beginner-level German."
+    },
+    {
+        title: "Project Journey",
+        icon: "⚡",
+        description:
+            "My SITE 1101 experience includes constructing " +
+            "AND, OR and NOT logic gates on a breadboard, " +
+            "participating in Hour of Code and working " +
+            "with LEGO Mindstorms EV3 robotics."
+    }
+];
 
     const grid = document.getElementById("game-grid");
 
